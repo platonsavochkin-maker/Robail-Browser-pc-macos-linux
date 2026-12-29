@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Builds
+build/
+dist/
+*.spec
+*.exe
+
+# Local data and secrets
+.env
+.env.*
+!.env.example
+state.json
+*.log
+.idea/
+.vscode/
